@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxim Machev - Graphic Designer</title>
+    <meta name="description" content="Creative developer specializing in modern web experiences, UI/UX design, and interactive applications.">
+    <meta name="author" content="Maxim Machev">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>  
+    <header id="header" class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <div class="logo">Maxim Machev</div>
+                
+                <div class="nav-desktop">
+                    <button class="nav-link" data-section="about">About</button>
+                    <button class="nav-link" data-section="skills">Skills</button>
+                    <button class="nav-link" data-section="projects">Projects</button>
+                    <button class="nav-link" data-section="contact">Contact</button>
+                </div>
+
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+                    <svg id="menu-icon" class="menu-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg id="close-icon" class="close-icon hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div id="mobile-menu" class="mobile-menu hidden">
+                <div class="mobile-menu-content">
+                    <button class="mobile-nav-link" data-section="about">About</button>
+                    <button class="mobile-nav-link" data-section="skills">Skills</button>
+                    <button class="mobile-nav-link" data-section="projects">Projects</button>
+                    <button class="mobile-nav-link" data-section="contact">Contact</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Creative
+                            <span class="hero-title-accent">Graphic Designer</span>
+                        </h1>
+                        <p class="hero-description">
+                            I craft digital experiences that blend beautiful design with
+                            functional design. Specializing in modern design and
+                            user-centered design.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" data-section="projects">View My Work</button>
+                            <button class="btn btn-outline" data-section="contact">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                Get In Touch
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="hero-image-container">
+                        <div class="hero-image-wrapper">
+                            <img src="assets/profile-image.png" alt="Maxim Machev - Creative Developer" class="hero-image">
+                            <div class="hero-image-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <button class="scroll-btn" data-section="about">
+                    <span class="scroll-text">Scroll to explore</span>
+                    <svg class="scroll-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-description">
+                        I'm a passionate graphic designer with 5+ years of experience creating 
+                        exceptional digital experiences. I love turning complex problems 
+                        into simple, beautiful, and intuitive designs.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3 class="about-subtitle">My Journey</h3>
+                        <p class="about-paragraph">
+                            My journey in tech began with a curiosity about how things work. 
+                            This led me to discover the perfect blend of creativity and logic 
+                            in design. Over the years, I've worked with startups and 
+                            established companies, helping them bring their digital visions to life.
+                        </p>
+                        <p class="about-paragraph">
+                            When I'm not designing, you can find me exploring new design trends, 
+                            contributing to open-source projects, or enjoying a good cup of coffee 
+                            while brainstorming the next big idea.
+                        </p>
+                    </div>
+
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <div class="highlight-icon-wrapper">
+                                <svg class="highlight-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="16 18 22 12 16 6"></polyline>
+                                    <polyline points="8 6 2 12 8 18"></polyline>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="highlight-title">Clean Design</h4>
+                                <p class="highlight-description">Writing maintainable, scalable code with modern best practices.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon-wrapper">
+                                <svg class="highlight-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7"></rect>
+                                    <rect x="14" y="3" width="7" height="7"></rect>
+                                    <rect x="14" y="14" width="7" height="7"></rect>
+                                    <rect x="3" y="14" width="7" height="7"></rect>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="highlight-title">Design Focus</h4>
+                                <p class="highlight-description">Creating visually appealing interfaces that users love.</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon-wrapper">
+                                <svg class="highlight-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 11l3 3L22 4"></path>
+                                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="highlight-title">Problem Solving</h4>
+                                <p class="highlight-description">Finding creative solutions to complex design challenges.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-elevated">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <p class="section-description">
+                        A comprehensive toolkit built through years of experience and 
+                        continuous learning in the ever-evolving design landscape.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3 class="skill-card-title">Graphic Design</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">Logo Design</span>
+                            <span class="skill-badge">Adobe Photoshop</span>
+                            <span class="skill-badge">Adobe Illustrator</span>
+                            <span class="skill-badge">Adobe InDesign</span>
+                            <span class="skill-badge">Adobe Premiere Pro</span>
+                            <span class="skill-badge">Adobe After Effects</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card-title">Video Editing</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">Adobe Premiere Pro</span>
+                            <span class="skill-badge">Adobe After Effects</span>
+                            <span class="skill-badge">Adobe Photoshop</span>
+                            <span class="skill-badge">Adobe Illustrator</span>
+                            <span class="skill-badge">Adobe InDesign</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card-title">Web Design</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">Figma</span>
+                            <span class="skill-badge">Adobe Illustrator</span>
+                            <span class="skill-badge">Adobe InDesign</span>
+                            <span class="skill-badge">Adobe Photoshop</span>
+                            <span class="skill-badge">Adobe Premiere Pro</span>
+                            <span class="skill-badge">Adobe After Effects</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <h3 class="skill-card-title">UI/UX Design</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">UI/UX Design</span>
+                            <span class="skill-badge">Prototyping</span>
+                            <span class="skill-badge">Design Systems</span>
+                            <span class="skill-badge">User Research</span>
+                            <span class="skill-badge">Accessibility</span>
+                            <span class="skill-badge">Motion Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-footer">
+                    <p class="skills-footer-text">Always learning and exploring new design trends to stay at the forefront of design.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-description">
+                        A selection of recent work that showcases my passion for creating 
+                        exceptional design.
+                    </p>
+                </div>
+
+                <div class="projects-wrapper">
+                    <div id="projects-carousel" class="projects-carousel">
+                        <div class="project-card" data-index="0">
+                            <div class="project-card-inner">
+                                <div class="project-image-wrapper">
+                                    <img src="assets/project-1.png" alt="E-Commerce Platform" class="project-image">
+                                    <div class="project-overlay"></div>
+                                </div>
+                                <div class="project-details">
+                                    <h3 class="project-title">Logo Design</h3>
+                                    <p class="project-description">
+                                        A modern logo design for a startup company.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="project-tech-badge">Adobe Illustrator</span>
+                                        <span class="project-tech-badge">Adobe Photoshop</span>
+                                        <span class="project-tech-badge">Adobe InDesign</span>
+                                        <span class="project-tech-badge">Adobe Premiere Pro</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-primary btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                <polyline points="15 3 21 3 21 9"></polyline>
+                                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                                            </svg>
+                                            Live Demo
+                                        </button>
+                                        <button class="btn btn-outline btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                            </svg>
+                                            Code
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card" data-index="1">
+                            <div class="project-card-inner">
+                                <div class="project-image-wrapper">
+                                    <img src="assets/project-2.png" alt="Task Management App" class="project-image">
+                                    <div class="project-overlay"></div>
+                                </div>
+                                <div class="project-details">
+                                    <h3 class="project-title">Video Editing</h3>
+                                    <p class="project-description">
+                                        A video editing for a startup company.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="project-tech-badge">Adobe Premiere Pro</span>
+                                        <span class="project-tech-badge">Adobe After Effects</span>
+                                        <span class="project-tech-badge">Adobe Photoshop</span>
+                                        <span class="project-tech-badge">Adobe Illustrator</span>
+                                        <span class="project-tech-badge">Adobe InDesign</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-primary btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                <polyline points="15 3 21 3 21 9"></polyline>
+                                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                                            </svg>
+                                            Live Demo
+                                        </button>
+                                        <button class="btn btn-outline btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                            </svg>
+                                            Code
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-card" data-index="2">
+                            <div class="project-card-inner">
+                                <div class="project-image-wrapper">
+                                    <img src="assets/project-3.png" alt="Creative Agency Website" class="project-image">
+                                    <div class="project-overlay"></div>
+                                </div>
+                                <div class="project-details">
+                                    <h3 class="project-title">Web Design</h3>
+                                    <p class="project-description">
+                                        A web design for a startup company.
+                                    </p>
+                                    <div class="project-tech">
+                                        <span class="project-tech-badge">Figma</span>
+                                        <span class="project-tech-badge">Adobe Illustrator</span>
+                                        <span class="project-tech-badge">Adobe InDesign</span>
+                                        <span class="project-tech-badge">Adobe Photoshop</span>
+                                        <span class="project-tech-badge">Adobe Premiere Pro</span>
+                                        <span class="project-tech-badge">Adobe After Effects</span>
+                                    </div>
+                                    <div class="project-actions">
+                                        <button class="btn btn-primary btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                                <polyline points="15 3 21 3 21 9"></polyline>
+                                                <line x1="10" y1="14" x2="21" y2="3"></line>
+                                            </svg>
+                                            Live Demo
+                                        </button>
+                                        <button class="btn btn-outline btn-sm" onclick="window.open('#', '_blank')">
+                                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                            </svg>
+                                            Code
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-controls">
+                        <button id="project-prev" class="btn btn-outline">
+                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                            Previous
+                        </button>
+                        <button id="project-next" class="btn btn-primary">
+                            Next
+                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-elevated">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Create Something Amazing</h2>
+                    <p class="section-description">
+                        Have a project in mind? I'd love to hear about it. 
+                        Let's discuss how we can bring your ideas to life through design.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-form-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="your.email@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Tell me about your project..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <div class="contact-info-header">
+                            <h3 class="contact-info-title">Get In Touch</h3>
+                            <p class="contact-info-text">
+                                I'm always open to discussing new opportunities, interesting projects, 
+                                or just having a friendly chat about design.
+                            </p>
+                        </div>
+
+                        <div class="contact-info-cards">
+                            <div class="contact-info-card" onclick="window.open('mailto:maximmachev13@gmail.com', '_blank')">
+                                <div class="contact-info-icon-wrapper">
+                                    <svg class="contact-info-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="contact-info-label">Email</h4>
+                                    <p class="contact-info-value">maximmachev13@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card" onclick="window.open('tel:+359898000000', '_blank')">
+                                <div class="contact-info-icon-wrapper">
+                                    <svg class="contact-info-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="contact-info-label">Phone</h4>
+                                    <p class="contact-info-value">+359 898 000 000</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="contact-info-icon-wrapper">
+                                    <svg class="contact-info-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="contact-info-label">Location</h4>
+                                    <p class="contact-info-value">Sofia, Bulgaria</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3 class="footer-title">Maxim Machev</h3>
+                    <p class="footer-subtitle">Graphic Designer</p>
+                </div>
+
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-bottom-text">
+                    Made with 
+                    <svg class="footer-heart" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    by Maxim Machev
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast hidden">
+        <div class="toast-content">
+            <div class="toast-title">Message sent!</div>
+            <div class="toast-description">Thank you for reaching out. I'll get back to you soon.</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
